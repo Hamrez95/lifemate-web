@@ -23,3 +23,6 @@ Public-facing marketing website for **LifeMate**, intended for `https://mylifema
 This is a public repository and public website. Do not commit internal financial projections, funding terms, private roadmap details, credentials, tokens, private API URLs, personal medical data, or unreleased feature inventories.
 
 Keep public messaging focused on LifeMate as the ecosystem and on **WellMate** and **CareMate** as the two current product pillars.
+
+
+AI agents and contributors should start with [AI_HANDOFF.md](AI_HANDOFF.md) before changing the public website.
