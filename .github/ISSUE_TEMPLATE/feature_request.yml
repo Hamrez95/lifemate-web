@@ -1,0 +1,27 @@
+name: Feature request
+description: Suggest an improvement to the public website or contributor experience
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Keep proposals limited to public website or repository experience. Do not include personal or health information, credentials, private roadmaps, or details of unreleased product capabilities.
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or opportunity
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Suggested change
+    validations:
+      required: true
+  - type: textarea
+    id: impact
+    attributes:
+      label: Expected benefit and possible trade-offs
+    validations:
+      required: false
