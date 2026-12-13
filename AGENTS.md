@@ -1,5 +1,12 @@
 # Repository agent guidance
 
+## Start here
+
+- Read [AI_HANDOFF.md](AI_HANDOFF.md) for the page map, integration boundaries, and verification steps.
+- A website fork requires no Supabase, SMS, deployment credentials, or personal account settings.
+- Update both languages together and run `npm run build` followed by `npm run check:site`.
+- Public copy and assets must use synthetic examples and project links, not personal contact or medical details.
+
 ## Graphify context optimization
 - Project-scoped Graphify skills live at `.agents/skills/graphify/SKILL.md` and `.codex/skills/graphify/SKILL.md`.
 - For codebase architecture, dependency, impact-analysis, and code-navigation questions, use `graphify query`, `graphify path`, or `graphify explain` before broad grep/file reads whenever `graphify-out/graph.json` exists.

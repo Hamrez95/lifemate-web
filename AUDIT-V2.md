@@ -32,7 +32,7 @@ Important: the repository currently contains low-resolution derivatives of the u
 The baseline hero and ecosystem copy still over-emphasize “two apps + a connection”. This makes LifeMate read as a connector rather than the parent ecosystem.
 
 ### Information architecture
-The baseline contains the right subjects but the hierarchy is product-led. V2 should sequence: LifeMate → ecosystem → current products → flow → privacy/trust → founder → launch.
+The baseline contains the right subjects but the hierarchy is product-led. V2 should sequence: LifeMate → ecosystem → current products → flow → privacy/trust → project story → launch.
 
 ### UX / CTA hierarchy
 The baseline hero sends users directly to WellMate/CareMate. V2 should first explain the ecosystem, then let users explore products. Pre-launch CTAs must be actionable rather than dead download buttons.
@@ -74,7 +74,7 @@ Retained as a small optional control. Colors are tokenized so light/dark share t
 3. WellMate and CareMate each receive one focused benefit-led section.
 4. Three-step “How it works”.
 5. Privacy as a value proposition plus legal detail pages.
-6. Founder section with verified email only; no guessed LinkedIn URL.
-7. Coming Soon store states plus a real `mailto:` early-access CTA.
+6. Project story with the official collaboration issue; no individual contact details.
+7. Coming Soon store states and a GitHub project updates link; no signup claim.
 8. Separate `en.html`, `privacy-en.html`, and `terms-en.html` for real LTR and metadata.
 9. Static Cloudflare Workers architecture preserved.

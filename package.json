@@ -4,7 +4,8 @@
   "version": "1.0.0",
   "scripts": {
     "dev": "vite --host 0.0.0.0",
-    "build": "vite build"
+    "build": "vite build",
+    "check:site": "node scripts/check-site.mjs"
   },
   "devDependencies": {
     "vite": "8.4.1"
