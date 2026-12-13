@@ -1,17 +1,11 @@
-# LifeMate preview workflow
+# Preview and release boundaries
 
-Production is served only from `main` and must not be changed without explicit approval.
+For contribution review, start from `main`; no remote preview branch or Cloudflare login is required. Install with Node 24 and `npm ci --ignore-scripts --no-audit --no-fund`, then run `npm run dev -- --host 127.0.0.1` and use the local URL Vite prints.
 
-Development flow:
+Check the Persian and English home, privacy, and terms pairs. Review the mobile navigation with keyboard and touch, check reduced motion where relevant, and run `npm run build` followed by `npm run check:site`. See [README.md](README.md#repository-map) for the routes and [AI_HANDOFF.md](AI_HANDOFF.md) for changes that need additional review.
 
-1. Start from the real `preview` branch.
-2. Implement isolated work on a feature/refactor branch.
-3. QA the feature branch.
-4. Fast-forward/update `preview` for stakeholder review.
-5. Cloudflare Workers Git integration builds non-production branches automatically.
-6. Only after explicit approval: open/merge a PR into `main`.
+## Hosted previews and live release
 
-Current work branch: `redesign/cinematic-lifemate-v1`.
-Current design direction: a cinematic, character-led consumer-health experience built around oversized LifeMate typography, the official loop logo, warm cream/coral surfaces, mint WellMate and sky-blue CareMate. The selected visual target and delivery contract are recorded in `DESIGN-PLAN.md`.
+Preview and release branch names may remain in Git history, but are not the standard contribution path. Do not assume a push publishes a hosted preview or updates the public Worker. The current `main` workflows build and check source; neither deploys it.
 
-Important: preview/refactor intentionally carries `noindex,nofollow` in HTML, `_headers` and `robots.txt`. Remove the preview noindex controls as a deliberate production-release step before merging to `main`.
+Any hosted preview or release needs a separately coordinated change. Preserve existing no-index directives for non-production previews; do not alter crawling directives, the Worker, routes, domains, or deployment settings as part of routine contribution work.

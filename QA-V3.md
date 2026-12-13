@@ -1,5 +1,7 @@
 # LifeMate website V3 QA
 
+> **Historical.** This document records an earlier design or QA pass. It is not current deployment guidance or proof of current test coverage. Start with the [README](README.md) for the current contribution workflow.
+
 Scope: homepage, privacy and terms pages in Persian and English.
 
 ## Responsive review

@@ -1,5 +1,7 @@
 # LifeMate Brand / UX V2 Audit
 
+> **Historical.** This document records an earlier design or QA pass. It is not current deployment guidance or proof of current test coverage. Start with the [README](README.md) for the current contribution workflow.
+
 Branch baseline: `preview` @ `d2672564bc9f60e123e80024f4db820d2750db72`
 Refactor branch: `refactor/lifemate-brand-ux-v2`
 
