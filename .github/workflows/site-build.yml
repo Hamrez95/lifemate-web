@@ -1,0 +1,28 @@
+name: public-site-build
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '24'
+      - run: npm ci --no-audit --no-fund --ignore-scripts
+      - run: npm run build
+      - name: Verify the localized site and public metadata
+        run: |
+          for f in index.html en.html 404.html privacy.html privacy-en.html terms.html terms-en.html robots.txt sitemap.xml _headers script.js assets/media/lifemate-share-card.jpg; do
+            test -s "dist/$f" || { echo "Missing site asset: $f"; exit 1; }
+          done

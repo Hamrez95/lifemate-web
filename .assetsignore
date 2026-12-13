@@ -4,3 +4,17 @@ wrangler.jsonc
 _headers
 .git
 .git/**
+
+node_modules
+node_modules/**
+dist
+dist/**
+package.json
+package-lock.json
+vite.config.mjs
+.github
+.github/**
+.agents
+.agents/**
+.codex
+.codex/**
