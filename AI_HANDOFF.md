@@ -1,24 +1,19 @@
-# LifeMate public website handoff
+# Website handoff for contributors and agents
 
-This repository is the static public-facing website for LifeMate. It is separate from the Flutter clients, Supabase healthcare API and Command Center. Keep it suitable for anonymous visitors and avoid adding paths that expose operational systems.
+Start with the [README](README.md) for scope, stack versions, and the complete page map. Read [AGENTS.md](AGENTS.md) before editing. This repo owns the public static site, not mobile, healthcare APIs, or Command Center.
 
-## Start here
+| Task | Touch first | Verify |
+| --- | --- | --- |
+| Homepage copy or layout | [index.html](index.html), [en.html](en.html), shared [styles.css](styles.css) and [styles-fixes.css](styles-fixes.css) | Both languages at narrow and wide widths; equivalent visitor claims |
+| Menu or motion | [script.js](script.js) and matching HTML data attributes | Keyboard, Escape/focus, small-screen menu and reduced motion |
+| Privacy or terms copy | The paired legal pages in the [page map](README.md#repository-map) | Consistent wording, correct locale links, no unsupported product or privacy assurance |
+| Add or change a page or asset | [vite.config.mjs](vite.config.mjs), [scripts/check-site.mjs](scripts/check-site.mjs), and relevant sitemap/robots metadata | Build output, local links, and indexing directives |
+| Requests involving mobile apps, APIs, admin, or live infrastructure | Cross-repository links in the [README](README.md) | Keep the request out of the website unless an actual visitor-facing change is needed |
 
-1. Read [AGENTS.md](AGENTS.md) for repository and release rules.
-2. Read [README.md](README.md) for hosting configuration and public-content boundaries.
-3. Review the relevant page, styles, script and legal pages before changes. The Persian landing page is `index.html`, the English page is `en.html`, localized legal pages are `privacy*.html` and `terms*.html`, and `script.js` handles client-side interactions.
-4. Check `git status`, current branch, recent commits and open PRs before editing.
+Use Node 24, `npm ci --ignore-scripts --no-audit --no-fund`, `npm run build`, and `npm run check:site`. For visual review use the [local preview guidance](PREVIEW.md). Record what you did not test; a passing build does not verify the live Worker, external services, or mobile product behavior. Root-level design and QA documents marked **Historical** are background, not current instructions or evidence of current browser coverage.
 
-## Runtime boundary
+## Public boundary
 
-The site is static HTML, CSS, JavaScript and media assets. A fork needs no Supabase, SMS, account, API keys or secrets. The site does not collect early-access signups; its links take visitors to the project on GitHub for updates. Ordinary collaboration goes through the [public project issue](https://github.com/Hamrez95/LifeMate/issues/1260); use [SECURITY.md](SECURITY.md) for private reporting. Do not connect this public visitor path to production Auth, healthcare records, Admin APIs, Supabase Storage or internal dashboards. Do not add a form backend or analytics collector without reviewing privacy disclosures and obtaining an approved design.
+Use synthetic examples and project links rather than individual profiles or contact details. Do not add a connection to Auth, healthcare records, Admin APIs, Supabase Storage, or internal dashboards; do not add data collection or analytics without an approved design and reviewed disclosures. Do not publish private assets, credentials, or unsupported launch and clinical claims. Use [SECURITY.md](SECURITY.md) for a suspected exposure, not a public issue.
 
-## Safe review
-
-Use synthetic examples. Public imagery and copy must not reveal a real person's health details, phone, account, private roadmap, internal screenshots or credentials. Do not claim the apps are publicly released, clinically validated or production ready unless current evidence supports the exact statement. Use project-owned links instead of personal profiles, contact addresses or biographies. The site source is publicly visible, but no project-wide reuse license has been identified. Brand and asset permissions are separate.
-
-## Local verification
-
-Use the Node version required by the current CI or hosting workflow, then run `npm ci --ignore-scripts`, `npm run build` and `npm run check:site`. Preview branches carry `noindex,nofollow` in HTML, `_headers` and `robots.txt`. Preserve those directives on preview and remove them only as part of an approved production release. `main` is the production branch. Review deployment settings and the Worker route against current Cloudflare state before any release change.
-
-For documentation-only changes, check links and the exact diff. For user-facing changes, verify Persian RTL and English LTR, responsive layout, legal-page links and accessibility behavior on the local build.
+Contributors do not need to deploy, alter routes, change preview indexing, or access the hosting account. Treat an approved source PR and a live release as separate outcomes.
