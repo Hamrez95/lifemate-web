@@ -20,7 +20,7 @@ LifeMate remains the parent health-and-care ecosystem. WellMate and CareMate are
 
 - Official LifeMate loop logo and wordmark.
 - Sticky, translucent warm surface with clear focus states.
-- Links to ecosystem, WellMate, women's health, CareMate, trust/privacy and founder.
+- Links to ecosystem, WellMate, women's health, CareMate, trust/privacy and the project story.
 - Primary early-access CTA.
 - FA/EN language switch with correct direction and mirrored spacing.
 - Compact accessible mobile menu.
@@ -70,16 +70,16 @@ LifeMate remains the parent health-and-care ecosystem. WellMate and CareMate are
 - Consent, transparency, minimum access and revocable control.
 - Link to the existing privacy page.
 
-### 9. Founder story
+### 9. Project story
 
-- Hamidreza Pakpour and the real family-care origin of LifeMate.
-- Human copy, email and LinkedIn links.
+- Describe the project’s goals without attributing personal or family details.
+- Link to the public project collaboration issue for contributions.
 
 ### 10. Early access and footer
 
 - WellMate and CareMate marked as coming soon.
 - No active store download links or fabricated QR codes.
-- Early-access email CTA, legal links and bilingual navigation.
+- Project GitHub updates CTA, legal links and bilingual navigation.
 
 ## Visual system
 

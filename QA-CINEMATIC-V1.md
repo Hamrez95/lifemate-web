@@ -29,7 +29,7 @@ After the feature branch is merged into `preview`, verify the fixed Cloudflare U
 - both mascot faces and the product phone remaining visible;
 - Persian RTL and English LTR copy alignment;
 - no horizontal overflow or clipped calls to action;
-- ecosystem fork, WellMate, women's health, CareMate, privacy, founder and early-access sections;
+- ecosystem fork, WellMate, women's health, CareMate, privacy, project story and early-access sections;
 - menu, language switch, anchors and reduced-motion behavior;
 - console and failed-resource errors.
 

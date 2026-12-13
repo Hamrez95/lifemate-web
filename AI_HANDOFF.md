@@ -11,14 +11,14 @@ This repository is the static public-facing website for LifeMate. It is separate
 
 ## Runtime boundary
 
-The site is static HTML, CSS, JavaScript and media assets. Early-access links open an email client. Do not connect this public visitor path to production Auth, healthcare records, Admin APIs, Supabase Storage or internal dashboards. Do not add a form backend or analytics collector without reviewing privacy disclosures and obtaining an approved design.
+The site is static HTML, CSS, JavaScript and media assets. A fork needs no Supabase, SMS, account, API keys or secrets. The site does not collect early-access signups; its links take visitors to the project on GitHub for updates. Ordinary collaboration goes through the [public project issue](https://github.com/Hamrez95/LifeMate/issues/1260); use [SECURITY.md](SECURITY.md) for private reporting. Do not connect this public visitor path to production Auth, healthcare records, Admin APIs, Supabase Storage or internal dashboards. Do not add a form backend or analytics collector without reviewing privacy disclosures and obtaining an approved design.
 
 ## Safe review
 
-Use synthetic examples. Public imagery and copy must not reveal a real person's health details, phone, account, private roadmap, internal screenshots or credentials. Do not claim the apps are publicly released, clinically validated or production ready unless current evidence supports the exact statement. The site source is publicly visible, but no project-wide reuse license has been identified. Brand and asset permissions are separate.
+Use synthetic examples. Public imagery and copy must not reveal a real person's health details, phone, account, private roadmap, internal screenshots or credentials. Do not claim the apps are publicly released, clinically validated or production ready unless current evidence supports the exact statement. Use project-owned links instead of personal profiles, contact addresses or biographies. The site source is publicly visible, but no project-wide reuse license has been identified. Brand and asset permissions are separate.
 
 ## Local verification
 
-Use the Node version required by the current CI or hosting workflow, then run `npm ci` and `npm run build`. Preview branches carry `noindex,nofollow` in HTML, `_headers` and `robots.txt`. Preserve those directives on preview and remove them only as part of an approved production release. `main` is the production branch. Review deployment settings and the Worker route against current Cloudflare state before any release change.
+Use the Node version required by the current CI or hosting workflow, then run `npm ci --ignore-scripts`, `npm run build` and `npm run check:site`. Preview branches carry `noindex,nofollow` in HTML, `_headers` and `robots.txt`. Preserve those directives on preview and remove them only as part of an approved production release. `main` is the production branch. Review deployment settings and the Worker route against current Cloudflare state before any release change.
 
 For documentation-only changes, check links and the exact diff. For user-facing changes, verify Persian RTL and English LTR, responsive layout, legal-page links and accessibility behavior on the local build.

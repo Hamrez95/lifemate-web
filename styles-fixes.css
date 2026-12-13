@@ -116,17 +116,8 @@ select {
   object-fit: contain;
 }
 
-.footer-bottom > a[href^="mailto:"] {
-  margin-left: auto;
-}
-
 @media (max-width: 620px) {
   .footer-bottom {
     gap: 12px;
-  }
-
-  .footer-bottom > a[href^="mailto:"] {
-    width: 100%;
-    margin-left: 0;
   }
 }
