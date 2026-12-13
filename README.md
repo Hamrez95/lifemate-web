@@ -1,10 +1,20 @@
 # LifeMate public website
 
-A bilingual, static introduction to LifeMate. The site explains the roles of **WellMate** (organizing everyday health routines) and **CareMate** (coordinating support with the person’s consent). This repository is a small, independently runnable entry point for contributors: you can improve the visitor experience without access to the mobile apps, a healthcare backend, or deployment accounts.
+The website is LifeMate’s front door in Persian and English. WellMate helps people organize everyday health routines; CareMate gives loved ones a way to help with permission. You can work on how the site tells that story without running the apps or connecting a health database.
+
+[🎨 Design preview](#design-preview) · [🛠 Run locally](#run-locally) · [🧭 Repository map](#repository-map)
 
 - [LifeMate Core](https://github.com/Hamrez95/LifeMate): Flutter apps, shared packages, backend and database migrations.
 - [LifeMate Command Center](https://github.com/Hamrez95/lifemate-admin): the separate administrative interface.
 - [Public collaboration issue](https://github.com/Hamrez95/LifeMate/issues/1260): coordinate cross-repository work. For a website bug or improvement, use this repository’s [issue chooser](https://github.com/Hamrez95/lifemate-web/issues/new/choose).
+
+## Design preview
+
+![Website preview showing the green WellMate and blue CareMate product cards on opposite sides of the LifeMate logo](.github/docs-media/website-en.webp)
+
+*The product section, captured from the English desktop layout.* [Persian mobile preview](.github/docs-media/website-fa.webp) · [Persian RTL source](index.html) · [English LTR source](en.html)
+
+The site pairs each product with its own illustrated companion. Run it locally to see the motion, try keyboard navigation, or turn on reduced motion and see how the layout adapts.
 
 ## What the repository ships
 
